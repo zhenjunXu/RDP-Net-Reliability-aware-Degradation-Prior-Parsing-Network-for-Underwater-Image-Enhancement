@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+datasets/
+results/
+outputs/
+runs/
+checkpoints/
+
+tmp/
+Manuscript.pdf
